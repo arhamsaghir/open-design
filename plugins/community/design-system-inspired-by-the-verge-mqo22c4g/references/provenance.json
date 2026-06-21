@@ -1,0 +1,19 @@
+{
+  "candidateId": "64c7fbb7-be35-421d-bb85-23d6ddb868a5",
+  "projectId": "6fe93ae5-0fb5-494e-8231-48d88af7239a",
+  "runId": "4f61f4a5-cf07-4e91-9ff3-f301f6913f8b",
+  "conversationId": "2ce10874-d049-4d48-ac08-e4740e99c12f",
+  "provenance": {
+    "summary": "Detected from mqo18ddz-DESIGN-theverge-_1_.md after a successful run.",
+    "detectedAt": 1782061750997
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqo18ddz-DESIGN-theverge-_1_.md",
+      "label": "mqo18ddz-DESIGN-theverge-_1_.md",
+      "size": 28368,
+      "copied": true
+    }
+  ]
+}
